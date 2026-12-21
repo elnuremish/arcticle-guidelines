@@ -136,7 +136,7 @@ main { max-width: 1920px; margin: auto; }
 .metrics { display: flex; flex-direction: column; gap: 5px; }
 .metrics strong { font-weight: 800; font-size: 17px; }
 .metrics span { color: #606060; font-size: 15px; }
-.sample { font-size: min(var(--size), calc(var(--size) * .8 + .5vw)); line-height: var(--leading); overflow-wrap: break-word; }
+.sample { font-size: var(--size); line-height: var(--leading); overflow-wrap: break-word; }
 .photos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
 .photos img { width: 100%; aspect-ratio: 1; object-fit: cover; }
 dialog { border: 0; padding: 48px 20px 20px; width: min(96vw, 155vh); max-height: 94vh; background: white; }
