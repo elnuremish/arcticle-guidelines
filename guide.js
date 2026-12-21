@@ -33,7 +33,8 @@ const chapters = [...document.querySelectorAll('main .chapter')];
 let frame;
 function updateNavigation() {
   const offset = document.querySelector('.topbar').getBoundingClientRect().height + 40;
-  const active = chapters.filter(chapter => chapter.getBoundingClientRect().top <= offset).at(-1);
+  const atBottom = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 4;
+  const active = atBottom ? chapters.at(-1) : chapters.filter(chapter => chapter.getBoundingClientRect().top <= offset).at(-1);
   links.forEach(link => link.classList.toggle('active', active && link.hash === '#' + active.id));
 }
 window.addEventListener('scroll', () => {
